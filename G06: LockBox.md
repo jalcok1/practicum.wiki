@@ -1,3 +1,3 @@
-Welcome to the practicum wiki!
+Welcome to the LockBox wiki!!
 
-Don't know what else to say, its a work in progress….
+Nothin else to say, its a work in progress.
