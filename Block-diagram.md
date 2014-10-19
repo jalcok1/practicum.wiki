@@ -1,0 +1,1 @@
+![](https://github.com/jalcok1/practicum/blob/master/411blockDiagram.jpg)
