@@ -1,1 +1,4 @@
-Welcome to the practicum wiki!
+Welcome to the **NES LockBox** - a Practicum project for G06
+
+This wiki is the main source of documentation for the developers working on 
+the NES LockBox project.
