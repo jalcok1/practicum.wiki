@@ -1,1 +1,1 @@
-Welcome to the **NES LockBox** wiki!!
+Welcome to the **NES LockBox** - a Practicum project for ECE411 at PSU
