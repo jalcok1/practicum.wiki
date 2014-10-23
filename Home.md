@@ -14,7 +14,7 @@ YES! This thing rocks!!!
 
 Links to stuff:
 =========
-[Project Proposal](../blob/master/411_assignments/proposal.docx)
-
+- [Project Proposal](../blob/master/411_assignments/proposal.docx)
+- [Carlos - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Carlos--Mariscal-Weekly-Progress-Report)
 
 
