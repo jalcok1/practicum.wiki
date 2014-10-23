@@ -1,4 +1,10 @@
-Welcome to the **NES LockBox** - a Practicum project for T06
+T06 - NES LockBox
+=========
 
-This wiki is the main source of documentation for the developers working on 
-the NES LockBox project.
+ECE411 - Practicum project
+
+=======
+Remember the Nintendo Entertainment System (NES)? We sure do.  This project is the brain child of Carlos Mariscal.  It simply is a box that locks. But thats not the cool part.  This box is electronically locked, and must be unlocked by using the old school NES controller as a user interface.  
+
+YES! This thing rocks!!!
+
