@@ -1,0 +1,12 @@
+Week ending 10/24/2014
+========
+###### **Completed Tasks:**
+1. Added all known parts to be used to the LockBox.lbr
+2. Completed first draft of the NES LockBox schematic
+3. Added link to the Wiki page 
+4. Updated the Wiki with the most current information including a link to the project proposal
+
+###### **Tasks for next week:**
+1. Have design review of LockBox.lbr and LockBox.sch
+2. Maintain Wiki as new information becomes Available
+3. Keep Carlos in Check!!! (Just kidding - no but really, am I??)
