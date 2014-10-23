@@ -12,6 +12,10 @@ YES! This thing rocks!!!
 - Luis Santiago
 - Chelsea Throop
 
+Quotes:
+=======
+* "No wonder why it doesn't work, we wired it wrong......"
+
 Links to stuff:
 =========
 - [Project Proposal](../blob/master/411_assignments/proposal.docx)
