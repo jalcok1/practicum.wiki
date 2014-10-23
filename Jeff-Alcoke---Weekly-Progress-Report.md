@@ -10,3 +10,4 @@ Week ending 10/24/2014
 1. Have design review of LockBox.lbr and LockBox.sch
 2. Maintain Wiki as new information becomes Available
 3. Keep Carlos in Check!!! (Just kidding - no but really, am I??)
+       please elaborate boss-CM
