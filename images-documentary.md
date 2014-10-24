@@ -1,0 +1,11 @@
+Some images that we have captured during our progress (hover to see the title text):
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%201.jpg "NES with encoder prototype (rats nest)")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%204.jpg "NES working prototype (Arduino used for 3.3 V supply)")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%202.jpg "encoder board diagram")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%203.jpg "encoder board rev.1")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%205.jpg "working prototype")
