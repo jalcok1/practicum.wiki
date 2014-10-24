@@ -1,7 +1,14 @@
-**Carlos Mariscal **
+Week ending 10/24/2014
+========
+###### **Completed Tasks:**
+1. wrote code to enable external interrupt from SELECT button
+2. wrote code to enable internal timer interrupt 
+3. confirmed that we will use an ethernet cable to interface with MCU
+4. wrote code for main algorithm 
+5. made working prototype on bread board that detects user input of a correct combination 
 
-objectives for WW43
-#  1.    code for interrupt for SELECT button.
-#  2.    code for timer interrupt for time out. 
-#  3.    figure out if we are going to use ethernet cable to interface to MCU.
-#  4.    pick pins for LCD.
+###### **Tasks for next week:**
+1. create board with SMT component for encoder 
+2. improve main algorithm 
+3. interface with LCD (if drivers are available)
+4. interface with Solenoid (if drivers are available)
