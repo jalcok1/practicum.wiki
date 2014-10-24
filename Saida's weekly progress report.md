@@ -1,11 +1,12 @@
 Completed Tasks:
 
-1. Downloaded Atmel Studio 6.2 successfully with help of Ryan and Carlos. 
-2. Tested "programmer" and built the first circuit.
-3. For practice wrote a small Up/Down counter and transferred it to MCU.
-4. Used 7 LED to verify Up/Down count.LED not glowing indicated zero and LED glowing indicated one.
-5. Combination of correct LED (glowing and not glowing) displayed correctly during each Up and Down count steps.
-6. Read I2C interface for LCD Display and completion of the hardware part is in progress.
+1. Downloaded Atmel Studio 6.2 successfully with help of Ryan and Carlos.
+2. Learned how to use GITHUB from Ryan. He is really very cooperative and helpful guy. 
+3. Tested "programmer" and built the first circuit.
+4. For practice wrote a small Up/Down counter and transferred it to MCU.
+5. Used 7 LED to verify Up/Down count.LED not glowing indicated zero and LED glowing indicated one.
+6. Combination of correct LED (glowing and not glowing) displayed correctly during each Up and Down count steps.
+7. Read I2C interface for LCD Display and completion of the hardware part is in progress.
 
 
 
