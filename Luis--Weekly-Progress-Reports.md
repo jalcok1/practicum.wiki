@@ -7,5 +7,5 @@ Week ending 10/24/2014
 
 ###### **Tasks for next week:**
 1. Build generic Library/Driver for ATmega chip (Init, Display array and passing single values)
-2. Build a Board at EPL from Jeff Schematic to ensure RGB dimensions are correct
+2. Build LCD board at EPL from Jeff's schematic to ensure RGB dimensions are correct
 3. Begin with Specific program functions (move cursor without displaying or with asterisks)
