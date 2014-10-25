@@ -23,3 +23,4 @@ Links to stuff:
 - [Jeff - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Jeff-Alcoke---Weekly-Progress-Report)
 - [Saida - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Saida-weekly-progress-report)
 - [Chelsea - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Chelsea-Throop-Weekly-Progress-Report)
+- [Luis - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Luis--Weekly-Progress-Reports)
