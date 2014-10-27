@@ -18,7 +18,11 @@ Quotes:
 
 Links to stuff:
 =========
+- [Product Design Specifications](https://github.com/jalcok1/practicum/blob/master/411_assignments/PracticumPDS.docx)
 - [Project Proposal](../blob/master/411_assignments/proposal.docx)
+
+Weekly Progress Reports
+=======
 - [Carlos - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Carlos--Mariscal-Weekly-Progress-Report)
 - [Jeff - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Jeff-Alcoke---Weekly-Progress-Report)
 - [Saida - Weekly Progress Reports](https://github.com/jalcok1/practicum/wiki/Saida-weekly-progress-report)
