@@ -9,3 +9,8 @@ Some images that we have captured during our progress (hover to see the title te
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%203.jpg "encoder board rev.1")
 
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%205.jpg "working prototype")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/controller.jpg "Controller")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/prototype_w:Controller.jpg "Prototype with controller")
+
