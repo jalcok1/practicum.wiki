@@ -1,3 +1,16 @@
+Week ending 10/31/2014
+========
+###### **Completed Tasks:**
+1. Ordered more solenoids for multiple prototypes
+2. Assigned new task for implementing user defined passcode.
+
+
+###### **Tasks for next week:**
+1. Group review meeting.
+2. Work with Carlos reviewing mainline code and implementing solenoid.
+3. Work on implementing Should and May sections.
+
+
 Week ending 10/24/2014
 ========
 ###### **Completed Tasks:**
