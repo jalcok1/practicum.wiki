@@ -1,5 +1,8 @@
 Week ending 10/31/2014
 ========
+Note: I had major hardware and drivers issues this week that did not allow me
+to work as I wanted. I want to thank Jeff for helping me get some of them sort it out
+
 ###### **Completed Tasks:**
 1. Wrote simple code to test and use LCD with ATmega
 2. Started a library with:
@@ -9,10 +12,11 @@ Week ending 10/31/2014
 4. Assisted Jeff in component layout and review schematics 
 
 ###### **Tasks for next week:**
-1. Research ATmega RAM capability of dynamic memory (Heap)to see if a print function can be written
-   (if not no big deal...nothing a for loop can't fix)
+1. Research ATmega RAM capability for dynamic memory (Heap)to see if a print function can 
+   be easily written and implemented (if not no big deal...nothing a for loop can't fix)
 2. review schematics to ensure parts have correct dimensions.
-3. TBD by Monday meeting. 
+3. TBD by Monday meeting. (beg for a project schedule)
+
 
 
 Week ending 10/24/2014
