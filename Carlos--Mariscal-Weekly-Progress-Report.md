@@ -1,3 +1,15 @@
+Week ending 10/31/2014
+========
+###### **Completed Tasks:**
+1. maintenance on main algorithm
+2. built encoder boards that will be placed inside NES controller
+3. built prototype ethernet and solenoid boards for final prototype
+
+###### **Tasks for next week:**
+1. interface main algorithm with LCD  
+2. help team members build a prototype board for further code development 
+
+
 Week ending 10/24/2014
 ========
 ###### **Completed Tasks:**
