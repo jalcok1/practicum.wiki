@@ -19,6 +19,8 @@ in a timely manner.
 3. TBD by Monday meeting. (beg for a project schedule)
 
 
+
+
 ****
 
 Week ending 10/24/2014
