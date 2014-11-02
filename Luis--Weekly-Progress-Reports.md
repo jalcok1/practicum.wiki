@@ -1,8 +1,8 @@
 Week ending 10/31/2014
 ========
 Note: I had major hardware and drivers issues this week that did not allow me
-to work as I wanted. Jeff, I want to thank you for helping me get some of them 
-sort it out in a timely manner.
+to work as I wanted. Jeff, thank you for helping me get some of them sort it out
+in a timely manner.
 
 ###### **Completed Tasks:**
 1. Wrote simple code to test and use LCD with ATmega
