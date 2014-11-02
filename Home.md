@@ -20,7 +20,7 @@ Links to stuff:
 =========
 - [Product Design Specifications](https://github.com/jalcok1/practicum/blob/master/411_assignments/PracticumPDS.docx)
 - [Project Proposal](../blob/master/411_assignments/proposal.docx)
-- [Schematic](../blob/master/eagle/LockBox.sch)
+- [Schematic](../blob/master/eagle)
 
 Weekly Progress Reports
 =======
