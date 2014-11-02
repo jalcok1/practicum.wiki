@@ -1,3 +1,17 @@
+Week ending 10/31/2014
+========
+###### **Completed Tasks:**
+1. Added links to project related documentation on the Wiki
+2. Finished the second revision of the LockBox schematic
+3. Maintained the LockBox eagle library
+    - Added new components
+    - Modified component footprints 
+
+###### **Tasks for nest week:**
+1. Complete board layout
+    - Have group review 
+2. Create a BOM of required parts
+
 Week ending 10/24/2014
 ========
 ###### **Completed Tasks:**
