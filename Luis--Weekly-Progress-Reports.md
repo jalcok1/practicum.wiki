@@ -1,15 +1,4 @@
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
+** *****
 Week ending 10/31/2014
 ========
 Note: I had major hardware and drivers issues this week that did not allow me
@@ -31,8 +20,7 @@ in a timely manner.
 3. TBD by Monday meeting. (beg for a project schedule)
 
 
-**========
-========**
+****
 
 Week ending 10/24/2014
 ========
