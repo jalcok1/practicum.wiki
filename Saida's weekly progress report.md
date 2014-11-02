@@ -2,8 +2,8 @@ Week ending 10/31/2014
 
 Completed Tasks:
 
-1. For LCD display hardware part is complete.
-2. LCD driver finished now waiting for programmer to test. Pocket programmer is not working. As per TA's recommendation I ordered AVR Dragon.
+1. For LCD display hardware part is completed.
+2. LCD driver is finished now waiting for programmer to test. Pocket programmer is not working. As per TA's recommendation I ordered another programmer that is AVR Dragon.
 
 Tasks for next week:
 
