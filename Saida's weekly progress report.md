@@ -1,3 +1,10 @@
+
+Week ending 10/31/2014
+
+
+
+Week ending 10/24/2014
+
 Completed Tasks:
 
 1. Downloaded Atmel Studio 6.2 successfully with help of Ryan and Carlos.
