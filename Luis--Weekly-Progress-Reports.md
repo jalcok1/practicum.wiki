@@ -14,11 +14,9 @@ in a timely manner.
 
 ###### **Tasks for next week:**
 1. Research ATmega RAM capability for dynamic memory (Heap)to see if a print function can 
-   be easily written and implemented (if not no big deal...nothing a for loop can't fix)
+   be easily written and implemented (if not, no big deal...nothing a for loop can't fix)
 2. review schematics to ensure parts have correct dimensions.
 3. TBD by Monday meeting. (beg for a project schedule)
-
-
 
 
 ****
