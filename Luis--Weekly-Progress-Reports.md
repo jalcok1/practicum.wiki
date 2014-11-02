@@ -1,4 +1,4 @@
-** *****
+** ***** **
 Week ending 10/31/2014
 ========
 Note: I had major hardware and drivers issues this week that did not allow me
