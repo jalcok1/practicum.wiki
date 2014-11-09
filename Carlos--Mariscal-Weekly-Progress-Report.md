@@ -1,9 +1,19 @@
+Week ending 10/7/2014
+========
+###### **Completed Tasks:**
+1. interfaced LCD drivers to main. 
+2. created LCD functions for ease of use
+3. built full prototype of lock box including all modules
+
+
+###### **Tasks for next week:**
+1. interface main algorithm with LCD  
+2. help team members build a prototype board for further code development 
+
 Week ending 10/31/2014
 ========
 ###### **Completed Tasks:**
-1. maintenance on main algorithm
-2. built encoder boards that will be placed inside NES controller
-3. built prototype ethernet and solenoid boards for final prototype
+1. work on box prototype. 
 
 ###### **Tasks for next week:**
 1. interface main algorithm with LCD  
