@@ -1,3 +1,11 @@
+Week ending 11/7/2014
+========
+###### **Completed Tasks:**
+1. Finished board layout
+
+###### **Tasks for nest week:**
+1. Create a BOM of required parts
+
 Week ending 10/31/2014
 ========
 ###### **Completed Tasks:**
