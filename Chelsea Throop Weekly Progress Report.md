@@ -1,3 +1,17 @@
+Week ending 11/7/2014
+========
+###### **Completed Tasks:**
+1. Received Solenoids
+2. Completed schedule/Gannt chart assignment
+3. Attended team meeting, schematic/board review
+
+
+###### **Tasks for next week:**
+1. Start next homework assignment
+2. Work with Carlos reviewing mainline code and implementing solenoid.
+
+
+
 Week ending 10/31/2014
 ========
 ###### **Completed Tasks:**
