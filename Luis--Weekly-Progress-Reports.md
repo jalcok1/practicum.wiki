@@ -3,7 +3,7 @@ Week ending 11/07/2014
 ###### **Completed Tasks:**
 1. Based on meeting decided to use loops to display words(no need to do more)
 2. Built 2nd LCD board to confirm dimensions (were incorrect (again) and were corrected)
-3. Reviewed Jeff final board designed made minor modification and it is ready to ship.
+3. Reviewed Jeff's final board design, made minor modification and it is ready to ship.
 
 ###### **Tasks for next week:**
 1. Do System Design/Modeling Homework
