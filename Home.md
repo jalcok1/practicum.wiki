@@ -20,6 +20,7 @@ Links to stuff:
 =========
 - [Product Design Specifications](https://github.com/jalcok1/practicum/blob/master/411_assignments/PracticumPDS.docx)
 - [Project Proposal](../blob/master/411_assignments/proposal.docx)
+- [Project Schedule](../blob/master/411_assignments/Schedule_Gannt.pdf)
 - [Schematic](../blob/master/eagle)
 
 Weekly Progress Reports
