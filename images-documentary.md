@@ -20,4 +20,4 @@ Some images that we have captured during our progress (hover to see the title te
 
 <a href="https://www.youtube.com/watch?v=vZjg-KaEvWg&list=UUjGe3e5LYTKLXwFvTWV0J_A
 " target="_blank"><img src="http://img.youtube.com/vi/vZjg-KaEvWg/0.jpg" 
-alt="Video of Prototype" width="240" height="180" border="10" /></a>
+alt="Video of Prototype" width="240" height="180" border="20" /></a>
