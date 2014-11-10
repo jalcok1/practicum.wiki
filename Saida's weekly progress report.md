@@ -1,3 +1,20 @@
+Week ending 11/7/2014
+=======
+
+Completed Tasks:
+
+1. Added Home_Screen, Wrong_Code and Open_lock in the LCD driver.
+
+Tasks for next week:
+
+2. Continue work on the LCD driver 
+
+
+
+
+
+
+
 Week ending 10/31/2014
 =======
 Completed Tasks:
