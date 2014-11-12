@@ -14,7 +14,7 @@ YES! This thing rocks!!!
 
 Quotes:
 =======
-* "No wonder why it doesn't work, we wired it wrong......"
+* "No wonder it doesn't work, we wired it wrong......"
 
 Links to stuff:
 =========
