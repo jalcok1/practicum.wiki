@@ -22,7 +22,7 @@ Links to stuff:
 - [Project Proposal](../blob/master/411_assignments/proposal.docx)
 - [Project Schedule](../blob/master/411_assignments/Schedule_Gannt.pdf)
 - [Schematic](../blob/master/eagle)
-- [Working Bread Board Prototype Video] (https://www.youtube.com/edit?o=U&feature=vm&video_id=vZjg-KaEvWg)
+- [Working Bread Board Prototype Video] (http://youtu.be/vZjg-KaEvWg)
 
 Weekly Progress Reports
 =======
