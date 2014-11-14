@@ -14,9 +14,9 @@ Some images that we have captured during our progress (hover to see the title te
 
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/prototype_w:Controller.jpg "Prototype with controller")
 
-![alt text](https://github.com/jalcok1/practicum/blob/master/images/IMG_2584.jpg "Prototype with controller")
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/IMG_2584.jpg "LDO voltage regulator 12V DC to 3.3 V DC")
 
-![alt text](https://github.com/jalcok1/practicum/blob/master/images/IMG_2582.jpg "Prototype with controller")
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/IMG_2582.jpg "Solenoid circuitry")
 
 Videos:
 ========
