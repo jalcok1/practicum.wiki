@@ -20,4 +20,4 @@ Videos:
 ========
 
 ##### Bread Board Prototype:
-[![Bread Board Prototype](http://img.youtube.com/vi/vZjg-KaEvWg/0.jpg)](http://www.youtube.com/watch?v=vZjg-KaEvWg)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/vZjg-KaEvWg/0.jpg)](http://www.youtube.com/watch?v=vZjg-KaEvWg)
