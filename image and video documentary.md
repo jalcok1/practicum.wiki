@@ -1,5 +1,8 @@
 Some images that we have captured during our progress (hover to see the title text):
 ========
+
+Prototype
+====
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%201.jpg "NES with encoder prototype (rats nest)")
 
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%204.jpg "NES working prototype (Arduino used for 3.3 V supply)")
@@ -14,10 +17,14 @@ Some images that we have captured during our progress (hover to see the title te
 
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/LDO.jpg "LDO voltage regulator 12V DC to 3.3 V DC")
 
-![alt text](https://github.com/jalcok1/practicum/blob/master/images/Solenoid_circuitry.jpg "Solenoid circuitry")
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/Solenoid_Circuitry.jpg "Solenoid_Circuitry")
 
-Videos:
+Prototype Videos:
 ========
 
 ##### Bread Board Prototype:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/vZjg-KaEvWg/0.jpg)](http://www.youtube.com/watch?v=vZjg-KaEvWg)
+
+Final Hardware
+==========
+
