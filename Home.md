@@ -15,6 +15,7 @@ YES! This thing rocks!!!
 Quotes:
 =======
 * "No wonder it doesn't work, we wired it wrong......"
+* "What! You don't know the KONAMI cheet code!?!?!?!?"
 
 Links to stuff:
 =========
