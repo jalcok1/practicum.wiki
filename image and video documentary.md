@@ -28,3 +28,11 @@ Prototype Videos:
 Final Hardware
 ==========
 
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LCD_Break_Out_Board.jpg "LCD_Break_Out_Board")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/Da_Brains_Blank.jpg "Da_Brains_Blank")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/Da_Brains_Blank.jpg "Da_Brains_Assembled")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/Da_Brains_Blank.jpg "LCD_and_DaBrains")
+
