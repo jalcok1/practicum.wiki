@@ -36,3 +36,6 @@ Final Hardware
 
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/Da_Brains_Blank.jpg "LCD_and_DaBrains")
 
+##### Lock Box Videos:
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Mo5zacwgna4/0.jpg)](http://www.youtube.com/watch?v=Mo5zacwgna4)
