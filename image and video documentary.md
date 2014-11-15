@@ -1,7 +1,7 @@
 Some images that we have captured during our progress (hover to see the title text):
 ========
 
-Prototype
+Prototype Hardware
 ====
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%201.jpg "NES with encoder prototype (rats nest)")
 
