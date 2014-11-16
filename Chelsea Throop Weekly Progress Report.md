@@ -1,3 +1,17 @@
+Week ending 11/14/2014
+========
+###### **Completed Tasks:**
+1. Schedule/Gannt chart
+2. Attended team meeting
+
+
+
+###### **Tasks for next week:**
+1. Stuff board
+2. Debug 
+
+
+
 Week ending 11/7/2014
 ========
 ###### **Completed Tasks:**
