@@ -10,6 +10,17 @@ Week ending 10/14/2014
 ###### **Tasks for next week:**
 1. mount board to physical box 
 
+Week ending 10/7/2014
+========
+###### **Completed Tasks:**
+1.interfaced LCD drivers to main. 
+2.created LCD functions for ease of use
+3.built full prototype of lock box including all modules
+
+###### **Tasks for next week:**
+
+1.work on box prototype
+
 Week ending 10/31/2014
 ========
 ###### **Completed Tasks:**
