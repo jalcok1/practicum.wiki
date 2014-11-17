@@ -38,4 +38,5 @@ Final Hardware
 
 ##### Lock Box Videos:
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Mo5zacwgna4/0.jpg)](http://www.youtube.com/watch?v=Mo5zacwgna4)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Am9QSjDdTIc/0.jpg)](http://www.youtube.com/watch?v=Am9QSjDdTIc)
+
