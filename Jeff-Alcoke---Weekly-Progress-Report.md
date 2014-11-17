@@ -1,9 +1,18 @@
+Week ending 11/14/2014
+========
+###### **Completed Tasks:**
+1. Finished first draft of BOM with Saida's help
+
+###### **Tasks for next week:**
+1. Assist Saida with soldering and debugging 
+2. Help develop test plan
+
 Week ending 11/7/2014
 ========
 ###### **Completed Tasks:**
 1. Finished board layout
 
-###### **Tasks for nest week:**
+###### **Tasks for next week:**
 1. Create a BOM of required parts
 
 Week ending 10/31/2014
