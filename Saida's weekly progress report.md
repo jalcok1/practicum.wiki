@@ -1,10 +1,12 @@
 Week ending 11/14/2014
+
+
 Completed Tasks:
 
-1. Fixed AVR programmer with the help of Luis.
+1. Fixed AVR programmer with Luis's help.
 2. wrote code for up arrows and down arrows. Tested and worked perfectly ok.
 3. Uploaded code in the GitHub.
-4. Helped Jeff to make BOM.
+4. Made some part of BOM with Jeff's help.
 5. Attended group meeting
 
 Tasks for next week:
