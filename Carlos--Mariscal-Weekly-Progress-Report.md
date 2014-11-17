@@ -1,13 +1,14 @@
-Week ending 10/7/2014
+
+Week ending 10/14/2014
 ========
 ###### **Completed Tasks:**
-1. interfaced LCD drivers to main. 
-2. created LCD functions for ease of use
-3. built full prototype of lock box including all modules
+1. wrote code to support user defined passcode (saved to eeprom). 
+2. interfaced code for up and down arrows
+3. hand soldered board (first working board is complete!!!)
 
 
 ###### **Tasks for next week:**
-1. work on box prototype  
+1. mount board to physical box 
 
 Week ending 10/31/2014
 ========
