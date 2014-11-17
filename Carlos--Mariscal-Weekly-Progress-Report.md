@@ -1,5 +1,5 @@
 
-Week ending 10/14/2014
+Week ending 11/14/2014
 ========
 ###### **Completed Tasks:**
 1. wrote code to support user defined passcode (saved to eeprom). 
@@ -10,7 +10,7 @@ Week ending 10/14/2014
 ###### **Tasks for next week:**
 1. mount board to physical box 
 
-Week ending 10/7/2014
+Week ending 11/7/2014
 ========
 ###### **Completed Tasks:**
 1.interfaced LCD drivers to main. 
