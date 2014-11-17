@@ -24,6 +24,7 @@ Links to stuff:
 - [Project Schedule](../blob/master/411_assignments/Schedule_Gannt.pdf)
 - [Schematic](../blob/master/eagle)
 - [Working Bread Board Prototype Video] (http://youtu.be/vZjg-KaEvWg)
+- [Video Showing user defined passcode saved to eeprom] (http://youtu.be/Am9QSjDdTIc)
 
 Weekly Progress Reports
 =======
