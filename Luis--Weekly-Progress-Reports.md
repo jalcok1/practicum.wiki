@@ -1,3 +1,20 @@
+
+
+Week ending 11/14/2014
+========
+###### **Completed Tasks:**
+1. Built box to begin placement when boards comes back
+2. Helped with board Debug (No wonder why it doesn't work we wired it wrong... I Wonder who said that???)
+3. Placed board order. (Received)
+
+###### **Tasks for next week:**
+1. Begin test plan cases
+2. Make my controller and board
+3. Decide in Solenoid placement.
+4. Code Revision with Carlos or Saida
+
+
+
 Week ending 11/07/2014
 ========
 ###### **Completed Tasks:**
