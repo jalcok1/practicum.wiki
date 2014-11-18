@@ -15,7 +15,8 @@ YES! This thing rocks!!!
 Quotes:
 =======
 * "No wonder it doesn't work, we wired it wrong......"
-* "What! You don't know the KONAMI cheet code!?!?!?!?"
+* "What! You don't know the KONAMI cheat code!?!?!?!?" 
+- [KONAMI cheat code video] (http://youtu.be/7B-11JtPfUE)
 
 Links to stuff:
 =========
