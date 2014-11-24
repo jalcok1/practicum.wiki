@@ -1,5 +1,17 @@
 
 
+Week ending 11/21/2014
+========
+###### **Completed Tasks:**
+1. Soldered board
+2. Agreed on Solenoid placement. (Jeff built the part)
+
+
+###### **Tasks for next week:**
+1. Make my controllers 
+2. Begin construction of box to be used on demo.
+
+
 Week ending 11/14/2014
 ========
 ###### **Completed Tasks:**
