@@ -1,3 +1,15 @@
+Week ending 11/21/2014
+========
+###### **Completed Tasks:**
+1. Created solder mask using the lazer cutter
+2. Assisted Chelsea, Luis, and Saida with soldering of the main and LCD PCBs
+3. Created a door latch using the 3D printer
+
+###### **Tasks for next week:**
+1. Complete the LockBox prototype enclosure
+2. Test for proper operation of the complete system; LockBox with main, LCD and NES controller installed 
+
+
 Week ending 11/14/2014
 ========
 ###### **Completed Tasks:**
