@@ -1,3 +1,16 @@
+Week ending 11/21/2014
+
+
+Completed Tasks:
+1: Soldered with Jeff.
+2: Reviewed Carlo's Lock box code.
+
+Tasks for next week:
+1: start to write some part of project presentation
+2: Plan to work with JEff and Luis regarding Final touch up.
+
+
+
 Week ending 11/14/2014
 
 
