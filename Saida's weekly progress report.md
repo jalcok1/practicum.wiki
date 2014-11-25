@@ -3,13 +3,13 @@
 
 Completed Tasks:
 
-1: Soldered with Jeff.
-2: Reviewed Carlo's Lock box code.
+1. Soldered with Jeff.
+2. Reviewed Carlo's Lock box code.
 
 Tasks for next week:
 
-1: start to write some part of project presentation
-2: Plan to work with JEff and Luis for demo.
+1. start to write some part of project presentation.
+2. Plan to work with JEff and Luis for demo.
 
 
 
