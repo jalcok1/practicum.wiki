@@ -1,4 +1,4 @@
-**Week ending 11/21/2014**
+ **Week ending 11/21/2014**
 
 
 Completed Tasks:
