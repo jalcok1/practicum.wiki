@@ -26,6 +26,7 @@ Links to stuff:
 - [Schematic](../blob/master/eagle)
 - [Working Bread Board Prototype Video] (http://youtu.be/vZjg-KaEvWg)
 - [Video Showing user defined passcode saved to eeprom] (http://youtu.be/Am9QSjDdTIc)
+- [Test Plan](../blob/master/411_assignments/TestPlan.docx)
 
 Weekly Progress Reports
 =======
