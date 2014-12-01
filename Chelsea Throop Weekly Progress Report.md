@@ -1,3 +1,26 @@
+Week ending 11/28/2014
+========
+###### **Completed Tasks:**
+1. Turn in and complete test plan.
+2. Finished stuffing board
+
+
+###### **Tasks for next week:**
+1. Brainstorm for presentation
+
+Week ending 11/21/2014
+========
+###### **Completed Tasks:**
+1. Updated Schedule
+2. Began test plan 
+
+
+
+###### **Tasks for next week:**
+1. Finish test plan
+2. Stuff board
+
+
 Week ending 11/14/2014
 ========
 ###### **Completed Tasks:**
