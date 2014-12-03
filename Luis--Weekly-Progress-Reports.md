@@ -1,4 +1,14 @@
 
+Week ending 11/28/2014
+========
+###### **Completed Tasks:**
+1. Built box to used on demo
+2. Purchased part for assembly 
+
+
+###### **Tasks for next week:**
+1. Final assembly
+2. Add graphics to sides
 
 Week ending 11/21/2014
 ========
