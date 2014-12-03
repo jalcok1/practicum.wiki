@@ -36,7 +36,18 @@ Final Hardware
 
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/LCD_and_DaBrains.jpg "LCD_and_DaBrains")
 
+##### Lock Box (final product):
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LockBox1.jpg "Lock Box")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LockBox2.jpg "Lock Box")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LockBox3.jpg "Lock Box")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LockBox4.jpg "Lock Box")
+
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LockBox5.jpg "Lock Box")
+
 ##### Lock Box Videos:
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Am9QSjDdTIc/0.jpg)](http://www.youtube.com/watch?v=Am9QSjDdTIc)
-
