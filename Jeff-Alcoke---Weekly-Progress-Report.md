@@ -1,3 +1,15 @@
+Week ending 11/28/2014
+========
+###### **Completed Tasks:**
+1. Finished door hinge and door modifications
+2. Complete the LockBox prototype enclosure 
+
+###### **Tasks for next week:**
+1. Finish box, test and Validate system
+2. Test for proper operation of the complete assembled system; LockBox with main, LCD and NES controller installed 
+
+
+
 Week ending 11/21/2014
 ========
 ###### **Completed Tasks:**
