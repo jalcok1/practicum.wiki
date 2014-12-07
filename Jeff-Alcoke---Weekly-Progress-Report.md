@@ -3,7 +3,7 @@ Week ending 12/5/2014
 ###### **Completed Tasks:**
 1. Finished box
 2. Tested complete system for proper operation
-3. Started rough draft for the presentation power point
+3. Started rough draft for the presentation power point with Luis and Chelsea
 
 ######  **Tasks for next week:**
 1. Finish presentation power point
