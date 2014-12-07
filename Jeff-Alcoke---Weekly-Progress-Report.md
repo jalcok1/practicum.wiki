@@ -1,3 +1,14 @@
+Week ending 12/5/2014
+========
+###### **Completed Tasks:**
+1. Finished box
+2. Tested complete system for proper operation
+3. Started rough draft for the presentation power point
+
+######  **Tasks for next week:**
+1. Finish presentation power point
+2. Are we done yet? :-)
+
 Week ending 11/28/2014
 ========
 ###### **Completed Tasks:**
