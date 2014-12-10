@@ -5,7 +5,7 @@ Week ending 12/5/2014
 2. Assisted Jeff with assembly complete system for proper operation
 3. Started draft for the presentation power point with Jeff and Chelsea
 
-###***Tasks for next week:***
+###**Tasks for next week:**
 1. Review and practice final presentation
 2. Demo and be done...Hopefully!
 
