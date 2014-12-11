@@ -27,6 +27,8 @@ Links to stuff:
 - [Working Bread Board Prototype Video] (http://youtu.be/vZjg-KaEvWg)
 - [Video Showing user defined passcode saved to eeprom] (http://youtu.be/Am9QSjDdTIc)
 - [Test Plan](../blob/master/411_assignments/TestPlan.docx)
+- [Presentation](http://prezi.com/xqi0v9afcebs/?utm_campaign=share&utm_medium=copy)
+- [BOM](../blob/master/eagle/T06_LockBox_bom.xlsx)
 
 Weekly Progress Reports
 =======
