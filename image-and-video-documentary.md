@@ -3,14 +3,11 @@ Some images that we have captured during our progress (hover to see the title te
 
 Prototype Hardware
 ====
-
-Capstone Competition poster
-![alt text](https://github.com/carlos97080/CM_Projects/blob/master/capstone/CAF_Poster_final.pdf)
-Block Diagram
-![alt text](https://github.com/carlos97080/CM_Projects/blob/master/capstone/CAFBlock%20(1).png)
-GUI
-![alt text](https://github.com/carlos97080/CM_Projects/blob/master/capstone/GUI.PNG)
-Original Hardware
-![alt text](https://github.com/carlos97080/CM_Projects/blob/master/capstone/IMG_3074.png)
-New Hardware
-![alt text](https://github.com/carlos97080/CM_Projects/blob/master/capstone/IMG_3113.png)
+NES controller hack
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/ECE411%20Lock%20Box%20-%201.jpg)
+first prototype
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/Working_Prototype.png)
+Assembled hardware
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/Da_Brains_Assembled.jpg)
+Hardware
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LCD_and_DaBrains.jpg)
