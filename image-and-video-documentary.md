@@ -11,3 +11,5 @@ Assembled hardware
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/Da_Brains_Assembled.jpg)
 Hardware
 ![alt text](https://github.com/jalcok1/practicum/blob/master/images/LCD_and_DaBrains.jpg)
+The LockBox
+![alt text](https://github.com/jalcok1/practicum/blob/master/images/LockBox3.jpg)
